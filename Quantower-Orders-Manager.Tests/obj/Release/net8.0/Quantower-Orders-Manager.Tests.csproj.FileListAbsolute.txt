@@ -1,0 +1,47 @@
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.reporters.netcoreapp10.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.utility.netcoreapp10.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.deps.json
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.runtimeconfig.json
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\DivergentStrV0_1.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\bin\Release\net8.0\DivergentStrV0_1.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.csproj.AssemblyReference.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.AssemblyInfoInputs.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.AssemblyInfo.cs
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.csproj.CoreCompileInputs.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantowe.FCC4D19E.Up2Date
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\refint\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.genruntimeconfig.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update\OrderManager-feature-trailing-median-update\Quantower-Orders-Manager.Tests\obj\Release\net8.0\ref\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.reporters.netcoreapp10.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\xunit.runner.utility.netcoreapp10.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.deps.json
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.runtimeconfig.json
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\Quantower-Orders-Manager.Tests.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\DivergentStrV0_1.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\bin\Release\net8.0\DivergentStrV0_1.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.csproj.AssemblyReference.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.AssemblyInfoInputs.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.AssemblyInfo.cs
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.csproj.CoreCompileInputs.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantowe.FCC4D19E.Up2Date
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\refint\Quantower-Orders-Manager.Tests.dll
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.pdb
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\Quantower-Orders-Manager.Tests.genruntimeconfig.cache
+C:\Users\rfsim\Downloads\OrderManager-feature-trailing-median-update 1-20251027T035043Z-1-01\OrderManager-feature-trailing-median-update 1\Quantower-Orders-Manager.Tests\obj\Release\net8.0\ref\Quantower-Orders-Manager.Tests.dll
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\xunit.runner.reporters.netcoreapp10.dll
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\xunit.runner.utility.netcoreapp10.dll
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\Quantower-Orders-Manager.Tests.deps.json
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\Quantower-Orders-Manager.Tests.runtimeconfig.json
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\Quantower-Orders-Manager.Tests.dll
+F:\Quantower1\Settings\Scripts\Strategies\DivergentStrV0-1\Quantower-Orders-Manager.Tests.pdb
